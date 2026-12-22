@@ -1,6 +1,6 @@
 # Protain Seller — Bot qanday ishlaydi?
 
-**Protain Seller** — mijoz bilan tabiiy muloqot qiladigan, mos sport ozuqasini tanlaydigan, qo'shimcha mahsulot tavsiya qiladigan, telefon raqami va lokatsiyasini oladigan hamda tayyor buyurtmani operatorlar kanaliga yuboradigan Telegram sotuv boti.
+**Protain Seller** — Avval mijoz bilan suxbatlashadi qanday sport uzuqasi kerak ekanligini aniqlab eng mosini tavsiya qiladi, mijozga rasmlari bilan tashlab beradi agar maqul kelsa mijozni raqamini va manzilini olib qoladi so'ng, bu malumotlarni yopiq kanalga tashlaydi. Kelib tushgan malumotga asosan Call Centre mutahasislari mijoz bilan bog'lanib buyurtmasini yetkazib beradi.
 
 ## Umumiy oqim
 
