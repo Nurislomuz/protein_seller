@@ -1,6 +1,6 @@
 # Protain Seller
 
-A Telegram sales bot for a sports-nutrition shop in Tashkent. It chats with customers in Uzbek, recommends products from a CSV catalog, sends product photos, collects a phone number and location, and posts the order to a private operator channel. A call-center specialist then contacts the customer.
+A Telegram sales bot for a sports-nutrition shop in Tashkent. It chats with customers in Uzbek, recommends products from a CSV catalog, sends product photos, collects a phone number and location, and posts the order to a private operator channel. A call-center specialist then contacts the customer. BOT LINK: https://t.me/ProtainSeller_bot
 
 Built with plain Python 3.11, the Telegram Bot API (long polling) and Google Gemini function calling. The only third-party package is `certifi`.
 
